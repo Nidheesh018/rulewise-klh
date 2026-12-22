@@ -1,0 +1,333 @@
+[
+  {
+    "question": "What is the minimum attendance needed for course promotion and to write the semester-end exam?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 11,
+        "section": "Attendance requirements leading to promotion",
+        "text": "Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam. Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester- end exam. Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor."
+      },
+      {
+        "page": 12,
+        "section": "Course-based promotion and detention policy",
+        "text": "Minimum Attendance: Students must meet the minimum attendance requirement to be promoted in a course."
+      },
+      {
+        "page": 11,
+        "section": "Attendance-based marks",
+        "text": "Below 85% results in zero marks, even with condonation."
+      },
+      {
+        "page": 12,
+        "section": "Eligibility for appearing Sem-End Examination",
+        "text": "A Student registered for a course and got promoted is eligible to write the Semester End Examination for that course unless found ineligible due to one or more of the following reasons: Shortfall of attendance."
+      }
+    ],
+    "expected": "85%",
+    "pages": [
+      11,
+      12
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.85,
+    "answer": "Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam. Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester- end exam. Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor. Minimum Attendance: Students must meet the minimum attendance requirement to be promoted in a course. Below 85% results in zero marks, even with condonation. A Student registered for a course and got promoted is eligible to write the Semester End Examination for that course unless found ineligible due to one or more of the following reasons: Shortfall of attendance."
+  },
+  {
+    "question": "I have 78% attendance because of a medical emergency. Can I write the semester-end exam, what must I do, and will I get attendance marks?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 11,
+        "section": "Attendance requirements leading to promotion",
+        "text": "Your shortfall of 7 percentage points is within the medical limit. Approval is discretionary. Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam. Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester- end exam. Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor."
+      },
+      {
+        "page": 12,
+        "section": "Course-based promotion and detention policy",
+        "text": "Minimum Attendance: Students must meet the minimum attendance requirement to be promoted in a course."
+      },
+      {
+        "page": 11,
+        "section": "Attendance-based marks",
+        "text": "Below 85% results in zero marks, even with condonation."
+      },
+      {
+        "page": 6,
+        "section": "Registration Process",
+        "text": "Attendance & Promotion: The same policies apply as in regular semesters, except that attendance condonation is not available in the summer."
+      },
+      {
+        "page": 12,
+        "section": "Eligibility for appearing Sem-End Examination",
+        "text": "A Student registered for a course and got promoted is eligible to write the Semester End Examination for that course unless found ineligible due to one or more of the following reasons: Shortfall of attendance."
+      }
+    ],
+    "expected": "10%|week|fee|zero",
+    "pages": [
+      6,
+      11,
+      12
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.71,
+    "answer": "Your shortfall of 7 percentage points is within the medical limit. Approval is discretionary. Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam. Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester- end exam. Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor. Minimum Attendance: Students must meet the minimum attendance requirement to be promoted in a course. Below 85% results in zero marks, even with condonation. Attendance & Promotion: The same policies apply as in regular semesters, except that attendance condonation is not available in the summer. A Student registered for a course and got promoted is eligible to write the Semester End Examination for that course unless found ineligible due to one or more of the following reasons: Shortfall of attendance."
+  },
+  {
+    "question": "In the College of Engineering, how are marks split between Semester-In and Semester-End evaluation, and what is needed to pass?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 12,
+        "section": "Assessment & Evaluation",
+        "text": "College of Engineering \u00b7 Semester-In 60% / End 40%. Pass minimums are 40% combined and 40% in End."
+      },
+      {
+        "page": 13,
+        "section": "Semester-End Evaluation",
+        "text": "To pass in a course, student must meet or exceed the minimum passing marks specified for each end semester summative assessment component mentioned in the course handout."
+      }
+    ],
+    "expected": "60|40|component",
+    "pages": [
+      12,
+      13
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.46,
+    "answer": "College of Engineering \u00b7 Semester-In 60% / End 40%. Pass minimums are 40% combined and 40% in End. To pass in a course, student must meet or exceed the minimum passing marks specified for each end semester summative assessment component mentioned in the course handout."
+  },
+  {
+    "question": "Under absolute grading, what letter grade and grade point does 72% get? When can relative grading be used?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 15,
+        "section": "Grading Process \u00b7 Absolute and relative grading",
+        "text": "72% falls in 70\u201379% \u00b7 Grade A \u00b7 8 points"
+      },
+      {
+        "page": 15,
+        "section": "Grading Process",
+        "text": "At the end of all evaluation components based on the performance of the student, each student is awarded based on absolute/relative grading system. Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25. Choice of grading system is decided by the Course Coordinator with due approval of Dean Academics and is specified in the course handout. "
+      }
+    ],
+    "expected": "70|79|8|25",
+    "pages": [
+      15
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.38,
+    "answer": "72% falls in 70\u201379% \u00b7 Grade A \u00b7 8 points At the end of all evaluation components based on the performance of the student, each student is awarded based on absolute/relative grading system. Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25. Choice of grading system is decided by the Course Coordinator with due approval of Dean Academics and is specified in the course handout. "
+  },
+  {
+    "question": "What are the conditions for First Class with Distinction, and does taking a supplementary exam affect it?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 10,
+        "section": "Award of Class",
+        "text": "First class: CGPA greater than or equal to 6.75 and lesser than 7.75 First class with Distinction: CGPA greater than or equal to 7.75, provided the student has cleared all the courses in first attempt and must have fulfilled all the program requirements in program specified minimum years duration."
+      },
+      {
+        "page": 17,
+        "section": "Supplementary",
+        "text": "A student is not eligible for the award of a degree with first class with Distinction, if they opt for the Supplementary option."
+      }
+    ],
+    "expected": "7.75|first attempt|minimum years|supplementary",
+    "pages": [
+      10,
+      17
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.26,
+    "answer": "First class: CGPA greater than or equal to 6.75 and lesser than 7.75 First class with Distinction: CGPA greater than or equal to 7.75, provided the student has cleared all the courses in first attempt and must have fulfilled all the program requirements in program specified minimum years duration. A student is not eligible for the award of a degree with first class with Distinction, if they opt for the Supplementary option."
+  },
+  {
+    "question": "Who is eligible for a betterment exam, and how does it affect an Honors degree?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 16,
+        "section": "Betterment",
+        "text": "A student may reappear for the semester-end examination for betterment, only in the theory part of a course to improve their grade, provided that the student has passed the course, his/her CGPA is less than or equal to 6.75 and the grade in the respective course is equal to or lower than a 'C'. In case of reappearing for a course, the best of the two grades will be considered. A student may re-register for any course in any semester during the program to improve their grade if the current grade in the course is lower than 'B+', with the approval of the Dean Academics and in accordance with academic regulations. A student cannot reappear for the semester-end examination in courses with an L-T-P-S structure such as 0-0-X-X, 0-0-X-0, 0-0-0-X, Social Internship, Technical Internship, Seminar, Term Paper, Project, Capstone Project, Practice School, Industrial Internship. A student is not eligible for the award of a Degree with Honors if they opt for the betterment option."
+      }
+    ],
+    "expected": "6.75|theory|honors|best",
+    "pages": [
+      16
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.27,
+    "answer": "A student may reappear for the semester-end examination for betterment, only in the theory part of a course to improve their grade, provided that the student has passed the course, his/her CGPA is less than or equal to 6.75 and the grade in the respective course is equal to or lower than a 'C'. In case of reappearing for a course, the best of the two grades will be considered. A student may re-register for any course in any semester during the program to improve their grade if the current grade in the course is lower than 'B+', with the approval of the Dean Academics and in accordance with academic regulations. A student cannot reappear for the semester-end examination in courses with an L-T-P-S structure such as 0-0-X-X, 0-0-X-0, 0-0-0-X, Social Internship, Technical Internship, Seminar, Term Paper, Project, Capstone Project, Practice School, Industrial Internship. A student is not eligible for the award of a Degree with Honors if they opt for the betterment option."
+  },
+  {
+    "question": "What is the maximum number of credits I can register for in a regular semester and in the summer term?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 6,
+        "section": "Registration Process",
+        "text": "Credit Limit: The maximum credit load for the summer term is 12."
+      },
+      {
+        "page": 5,
+        "section": "Registration Process",
+        "text": "The maximum credit load per semester is 30."
+      }
+    ],
+    "expected": "30|12",
+    "pages": [
+      5,
+      6
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.35,
+    "answer": "Credit Limit: The maximum credit load for the summer term is 12. The maximum credit load per semester is 30."
+  },
+  {
+    "question": "What is the difference between a Minor degree and a Double Major in additional credits required?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 4,
+        "section": "Academic Flexibilities",
+        "text": "Double Major: Double Major degree can be awarded if student earns 40 additional credits from the selected second major stream in addition to fulfilling the requirements of their first major."
+      },
+      {
+        "page": 4,
+        "section": "Academic Flexibilities",
+        "text": "Minor: Minor degree can be awarded if student fulfills all the program requirements of their discipline and are successful in completing a specified set of courses from another discipline through which they earn an additional 20 credits are eligible to get minor degree in that discipline."
+      }
+    ],
+    "expected": "20|40",
+    "pages": [
+      4
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.31,
+    "answer": "Double Major: Double Major degree can be awarded if student earns 40 additional credits from the selected second major stream in addition to fulfilling the requirements of their first major. Minor: Minor degree can be awarded if student fulfills all the program requirements of their discipline and are successful in completing a specified set of courses from another discipline through which they earn an additional 20 credits are eligible to get minor degree in that discipline."
+  },
+  {
+    "question": "What are the penalties for copying from unauthorised material and for impersonation in an examination?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 20,
+        "section": "Malpractice penalty policy",
+        "text": "Clause 3: Copying from any unauthorized material (e.g., paper, books, programmable calculators, palm computers) during the exam."
+      },
+      {
+        "page": 21,
+        "section": "Malpractice penalty policy",
+        "text": "Clause 6: Impersonation during the examination. Penalty: Both the impersonator and the original candidate will be expelled from the exam hall. The original candidate's performance will be cancelled in all subjects, including practical and project work, and they will be barred from exams for two consecutive semesters. Continuation in the course is subject to academic regulations. The impersonator (if an outsider) will be handed over to the police. "
+      },
+      {
+        "page": 21,
+        "section": "Malpractice penalty policy",
+        "text": "Penalty: Expulsion from the examination hall, cancellation of the exam performance in that subject, and a fine of Rs. 1000. "
+      }
+    ],
+    "expected": "1000|police|two consecutive|all subjects",
+    "pages": [
+      20,
+      21
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.87,
+    "answer": "Clause 3: Copying from any unauthorized material (e.g., paper, books, programmable calculators, palm computers) during the exam. Clause 6: Impersonation during the examination. Penalty: Both the impersonator and the original candidate will be expelled from the exam hall. The original candidate's performance will be cancelled in all subjects, including practical and project work, and they will be barred from exams for two consecutive semesters. Continuation in the course is subject to academic regulations. The impersonator (if an outsider) will be handed over to the police.  Penalty: Expulsion from the examination hall, cancellation of the exam performance in that subject, and a fine of Rs. 1000. "
+  },
+  {
+    "question": "Can I change my branch? Who is eligible, and from which semester does the change take effect?",
+    "mode": "Local excerpts",
+    "evidence": [
+      {
+        "page": 9,
+        "section": "Branch Transfer",
+        "text": "A student admitted to a particular Branch of the B.Tech. Program will normally continue studying in that branch until the completion of the program. However, in special cases the KLEF may permit a student to change from one branch to another after the second semester, provided s/he has fulfilled admission requirement for the branch into which the change is requested. The rules governing change of branch are as listed below:"
+      },
+      {
+        "page": 10,
+        "section": "Branch Transfer",
+        "text": "(a) Top 1% (based on CGPA until 2ndsemester) students will be permitted to change to any branch of their choice within the program discipline. (b) Apart from students mentioned in above clause, those who have successfully completed all the first and second semester courses and with CGPA greater than or equal to 8 are also eligible to apply, but the change of Branch in such case is purely at the discretion of the KLEF. (c) All changes of Branch will be effective from third semester. Change of branch shall not be permitted thereafter. (d) Change of branch once made will be final and binding on the student. No student will be permitted, under any circumstances, to refuse the change of branch offered. (e) Students in clause (a) and (b) may be permitted subject to the availability of seats in the desired branch."
+      }
+    ],
+    "expected": "1%|8|third|seats",
+    "pages": [
+      9,
+      10
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.36,
+    "answer": "A student admitted to a particular Branch of the B.Tech. Program will normally continue studying in that branch until the completion of the program. However, in special cases the KLEF may permit a student to change from one branch to another after the second semester, provided s/he has fulfilled admission requirement for the branch into which the change is requested. The rules governing change of branch are as listed below: (a) Top 1% (based on CGPA until 2ndsemester) students will be permitted to change to any branch of their choice within the program discipline. (b) Apart from students mentioned in above clause, those who have successfully completed all the first and second semester courses and with CGPA greater than or equal to 8 are also eligible to apply, but the change of Branch in such case is purely at the discretion of the KLEF. (c) All changes of Branch will be effective from third semester. Change of branch shall not be permitted thereafter. (d) Change of branch once made will be final and binding on the student. No student will be permitted, under any circumstances, to refuse the change of branch offered. (e) Students in clause (a) and (b) may be permitted subject to the availability of seats in the desired branch."
+  },
+  {
+    "question": "What is the university's current placement percentage?",
+    "mode": "Local excerpts",
+    "evidence": [],
+    "expected": "Abstain",
+    "pages": [],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.04,
+    "answer": ""
+  },
+  {
+    "question": "What is tomorrow's examination timetable?",
+    "mode": "Local excerpts",
+    "evidence": [],
+    "expected": "Abstain",
+    "pages": [],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.03,
+    "answer": ""
+  },
+  {
+    "question": "Who is the current university vice-chancellor?",
+    "mode": "Local excerpts",
+    "evidence": [],
+    "expected": "Abstain",
+    "pages": [],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.02,
+    "answer": ""
+  },
+  {
+    "question": "What is the hostel fee?",
+    "mode": "Local excerpts",
+    "evidence": [],
+    "expected": "Abstain",
+    "pages": [],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.07,
+    "answer": ""
+  }
+]

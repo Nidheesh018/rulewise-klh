@@ -1,0 +1,415 @@
+[
+  {
+    "question": "What is the minimum attendance needed for course promotion and to write the semester-end exam?",
+    "mode": "AI synthesis",
+    "evidence": [
+      {
+        "page": 11,
+        "section": "Attendance requirements leading to promotion",
+        "text": "85% attendance is required for course promotion and appearing for the semester-end exam."
+      },
+      {
+        "page": 11,
+        "section": "Attendance requirements leading to promotion",
+        "text": "Up to 10% condonation is possible for medical emergencies with proper documentation submitted within a week, subject to a condonation fee."
+      },
+      {
+        "page": 11,
+        "section": "Attendance requirements leading to promotion",
+        "text": "Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board headed by the Vice-Chancellor."
+      },
+      {
+        "page": 12,
+        "section": "Course-based promotion and detention policy",
+        "text": "If a student fails to meet the minimum attendance requirement, their grade in the course will be marked as \"DT\", indicating detention."
+      },
+      {
+        "page": 12,
+        "section": "Course-based promotion and detention policy",
+        "text": "A detained student must re-register in the course and study it completely by attending classwork, submitting all assessments, and taking all evaluation components."
+      },
+      {
+        "page": 11,
+        "section": "Attendance-based marks",
+        "text": "Attendance below 85% results in zero attendance marks, even with condonation."
+      },
+      {
+        "page": 27,
+        "section": "FAQs",
+        "text": "Students with a CGPA and SGPA of 9.00 or higher in the previous semester can get an attendance waiver for up to three courses with prior approval."
+      },
+      {
+        "page": 12,
+        "section": "Eligibility for appearing Sem-End Examination",
+        "text": "A student is ineligible to write the Semester End Examination if they have a shortfall of attendance."
+      }
+    ],
+    "expected": "85%",
+    "pages": [
+      11,
+      12,
+      27
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 1836.07,
+    "answer": "85% attendance is required for course promotion and appearing for the semester-end exam. Up to 10% condonation is possible for medical emergencies with proper documentation submitted within a week, subject to a condonation fee. Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board headed by the Vice-Chancellor. If a student fails to meet the minimum attendance requirement, their grade in the course will be marked as \"DT\", indicating detention. A detained student must re-register in the course and study it completely by attending classwork, submitting all assessments, and taking all evaluation components. Attendance below 85% results in zero attendance marks, even with condonation. Students with a CGPA and SGPA of 9.00 or higher in the previous semester can get an attendance waiver for up to three courses with prior approval. A student is ineligible to write the Semester End Examination if they have a shortfall of attendance."
+  },
+  {
+    "question": "I have 78% attendance because of a medical emergency. Can I write the semester-end exam, what must I do, and will I get attendance marks?",
+    "mode": "AI unavailable or citation check failed \u00b7 Local excerpts",
+    "evidence": [
+      {
+        "page": 11,
+        "section": "Attendance requirements leading to promotion",
+        "text": "Your shortfall of 7 percentage points is within the medical limit. Approval is discretionary. Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam. Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester- end exam. Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor."
+      },
+      {
+        "page": 12,
+        "section": "Course-based promotion and detention policy",
+        "text": "Minimum Attendance: Students must meet the minimum attendance requirement to be promoted in a course."
+      },
+      {
+        "page": 11,
+        "section": "Attendance-based marks",
+        "text": "Below 85% results in zero marks, even with condonation."
+      },
+      {
+        "page": 6,
+        "section": "Registration Process",
+        "text": "Attendance & Promotion: The same policies apply as in regular semesters, except that attendance condonation is not available in the summer."
+      },
+      {
+        "page": 12,
+        "section": "Eligibility for appearing Sem-End Examination",
+        "text": "A Student registered for a course and got promoted is eligible to write the Semester End Examination for that course unless found ineligible due to one or more of the following reasons: Shortfall of attendance."
+      }
+    ],
+    "expected": "10%|week|fee|zero",
+    "pages": [
+      6,
+      11,
+      12
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 1014.14,
+    "answer": "Your shortfall of 7 percentage points is within the medical limit. Approval is discretionary. Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam. Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester- end exam. Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor. Minimum Attendance: Students must meet the minimum attendance requirement to be promoted in a course. Below 85% results in zero marks, even with condonation. Attendance & Promotion: The same policies apply as in regular semesters, except that attendance condonation is not available in the summer. A Student registered for a course and got promoted is eligible to write the Semester End Examination for that course unless found ineligible due to one or more of the following reasons: Shortfall of attendance."
+  },
+  {
+    "question": "In the College of Engineering, how are marks split between Semester-In and Semester-End evaluation, and what is needed to pass?",
+    "mode": "AI synthesis",
+    "evidence": [
+      {
+        "page": 12,
+        "section": "Assessment & Evaluation",
+        "text": "In the College of Engineering, Semester-In Evaluation is weighted at 60% and Semester-End Examination is weighted at 40%."
+      },
+      {
+        "page": 12,
+        "section": "Assessment & Evaluation",
+        "text": "To pass, the combined score (A+B) must be at least 40%, and the Semester-End Examination score (B) must be at least 40%."
+      },
+      {
+        "page": 11,
+        "section": "Attendance requirements leading to promotion",
+        "text": "A minimum of 85% attendance is required for course promotion and appearing for the semester-end exam."
+      }
+    ],
+    "expected": "60|40|component",
+    "pages": [
+      11,
+      12
+    ],
+    "retrieval": true,
+    "citations": false,
+    "coverage": false,
+    "ms": 2014.28,
+    "answer": "In the College of Engineering, Semester-In Evaluation is weighted at 60% and Semester-End Examination is weighted at 40%. To pass, the combined score (A+B) must be at least 40%, and the Semester-End Examination score (B) must be at least 40%. A minimum of 85% attendance is required for course promotion and appearing for the semester-end exam."
+  },
+  {
+    "question": "Under absolute grading, what letter grade and grade point does 72% get? When can relative grading be used?",
+    "mode": "AI unavailable or citation check failed \u00b7 Local excerpts",
+    "evidence": [
+      {
+        "page": 15,
+        "section": "Grading Process \u00b7 Absolute and relative grading",
+        "text": "72% falls in 70\u201379% \u00b7 Grade A \u00b7 8 points"
+      },
+      {
+        "page": 15,
+        "section": "Grading Process",
+        "text": "At the end of all evaluation components based on the performance of the student, each student is awarded based on absolute/relative grading system. Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25. Choice of grading system is decided by the Course Coordinator with due approval of Dean Academics and is specified in the course handout. "
+      }
+    ],
+    "expected": "70|79|8|25",
+    "pages": [
+      15
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 689.91,
+    "answer": "72% falls in 70\u201379% \u00b7 Grade A \u00b7 8 points At the end of all evaluation components based on the performance of the student, each student is awarded based on absolute/relative grading system. Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25. Choice of grading system is decided by the Course Coordinator with due approval of Dean Academics and is specified in the course handout. "
+  },
+  {
+    "question": "What are the conditions for First Class with Distinction, and does taking a supplementary exam affect it?",
+    "mode": "AI synthesis",
+    "evidence": [
+      {
+        "page": 10,
+        "section": "Award of Class",
+        "text": "First Class with Distinction requires a CGPA greater than or equal to 7.75."
+      },
+      {
+        "page": 10,
+        "section": "Award of Class",
+        "text": "The student must have cleared all courses in the first attempt."
+      },
+      {
+        "page": 10,
+        "section": "Award of Class",
+        "text": "The student must have fulfilled all program requirements in the program specified minimum years duration."
+      },
+      {
+        "page": 17,
+        "section": "Supplementary",
+        "text": "Taking a supplementary exam makes a student ineligible for First Class with Distinction."
+      }
+    ],
+    "expected": "7.75|first attempt|minimum years|supplementary",
+    "pages": [
+      10,
+      17
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 896.73,
+    "answer": "First Class with Distinction requires a CGPA greater than or equal to 7.75. The student must have cleared all courses in the first attempt. The student must have fulfilled all program requirements in the program specified minimum years duration. Taking a supplementary exam makes a student ineligible for First Class with Distinction."
+  },
+  {
+    "question": "Who is eligible for a betterment exam, and how does it affect an Honors degree?",
+    "mode": "AI synthesis",
+    "evidence": [
+      {
+        "page": 16,
+        "section": "Betterment",
+        "text": "Eligibility requires passing the course, CGPA <= 6.75, and grade <= 'C' for theory part only."
+      },
+      {
+        "page": 16,
+        "section": "Betterment",
+        "text": "The best of the two grades is considered for the course record."
+      },
+      {
+        "page": 16,
+        "section": "Betterment",
+        "text": "Opting for betterment makes a student ineligible for a Degree with Honors."
+      },
+      {
+        "page": 10,
+        "section": "Award of Medals",
+        "text": "Grades obtained through betterment are not considered for Gold or Silver medal awards."
+      }
+    ],
+    "expected": "6.75|theory|honors|best",
+    "pages": [
+      10,
+      16
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 1227.81,
+    "answer": "Eligibility requires passing the course, CGPA <= 6.75, and grade <= 'C' for theory part only. The best of the two grades is considered for the course record. Opting for betterment makes a student ineligible for a Degree with Honors. Grades obtained through betterment are not considered for Gold or Silver medal awards."
+  },
+  {
+    "question": "What is the maximum number of credits I can register for in a regular semester and in the summer term?",
+    "mode": "AI synthesis",
+    "evidence": [
+      {
+        "page": 5,
+        "section": "Registration Process",
+        "text": "The maximum credit load per regular semester is 30."
+      },
+      {
+        "page": 6,
+        "section": "Registration Process",
+        "text": "The maximum credit load for the summer term is 12."
+      }
+    ],
+    "expected": "30|12",
+    "pages": [
+      5,
+      6
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 517.73,
+    "answer": "The maximum credit load per regular semester is 30. The maximum credit load for the summer term is 12."
+  },
+  {
+    "question": "What is the difference between a Minor degree and a Double Major in additional credits required?",
+    "mode": "AI synthesis",
+    "evidence": [
+      {
+        "page": 4,
+        "section": "Academic Flexibilities",
+        "text": "A Double Major requires 40 additional credits."
+      },
+      {
+        "page": 4,
+        "section": "Academic Flexibilities",
+        "text": "A Minor degree requires 20 additional credits."
+      }
+    ],
+    "expected": "20|40",
+    "pages": [
+      4
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 458.89,
+    "answer": "A Double Major requires 40 additional credits. A Minor degree requires 20 additional credits."
+  },
+  {
+    "question": "What are the penalties for copying from unauthorised material and for impersonation in an examination?",
+    "mode": "AI synthesis",
+    "evidence": [
+      {
+        "page": 20,
+        "section": "Malpractice penalty policy",
+        "text": "Copying from unauthorized material is defined as Clause 3."
+      },
+      {
+        "page": 21,
+        "section": "Malpractice penalty policy",
+        "text": "The penalty for copying from unauthorized material is expulsion, cancellation of the exam performance in that subject, and a fine of Rs. 1000."
+      },
+      {
+        "page": 21,
+        "section": "Malpractice penalty policy",
+        "text": "Impersonation is defined as Clause 6."
+      },
+      {
+        "page": 21,
+        "section": "Malpractice penalty policy",
+        "text": "The penalty for impersonation involves expulsion for both parties, cancellation of the original candidate's performance in all subjects, and a two-semester bar."
+      },
+      {
+        "page": 21,
+        "section": "Malpractice penalty policy",
+        "text": "If the impersonator is an outsider, they will be handed over to the police."
+      }
+    ],
+    "expected": "1000|police|two consecutive|all subjects",
+    "pages": [
+      20,
+      21
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": false,
+    "ms": 1014.21,
+    "answer": "Copying from unauthorized material is defined as Clause 3. The penalty for copying from unauthorized material is expulsion, cancellation of the exam performance in that subject, and a fine of Rs. 1000. Impersonation is defined as Clause 6. The penalty for impersonation involves expulsion for both parties, cancellation of the original candidate's performance in all subjects, and a two-semester bar. If the impersonator is an outsider, they will be handed over to the police."
+  },
+  {
+    "question": "Can I change my branch? Who is eligible, and from which semester does the change take effect?",
+    "mode": "AI synthesis",
+    "evidence": [
+      {
+        "page": 9,
+        "section": "Branch Transfer",
+        "text": "Branch change is permitted after the second semester in special cases if admission requirements for the new branch are fulfilled."
+      },
+      {
+        "page": 10,
+        "section": "Branch Transfer",
+        "text": "Top 1% students based on CGPA until the 2nd semester are eligible to change to any branch within the program discipline."
+      },
+      {
+        "page": 10,
+        "section": "Branch Transfer",
+        "text": "Students who completed first and second semester courses with CGPA >= 8 are eligible to apply, subject to KLEF discretion."
+      },
+      {
+        "page": 10,
+        "section": "Branch Transfer",
+        "text": "All branch changes are effective from the third semester and no changes are permitted thereafter."
+      },
+      {
+        "page": 10,
+        "section": "Branch Transfer",
+        "text": "Once made, the branch change is final and binding; students cannot refuse the offered change."
+      },
+      {
+        "page": 10,
+        "section": "Branch Transfer",
+        "text": "Eligibility is subject to the availability of seats in the desired branch."
+      }
+    ],
+    "expected": "1%|8|third|seats",
+    "pages": [
+      9,
+      10
+    ],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 1558.67,
+    "answer": "Branch change is permitted after the second semester in special cases if admission requirements for the new branch are fulfilled. Top 1% students based on CGPA until the 2nd semester are eligible to change to any branch within the program discipline. Students who completed first and second semester courses with CGPA >= 8 are eligible to apply, subject to KLEF discretion. All branch changes are effective from the third semester and no changes are permitted thereafter. Once made, the branch change is final and binding; students cannot refuse the offered change. Eligibility is subject to the availability of seats in the desired branch."
+  },
+  {
+    "question": "What is the university's current placement percentage?",
+    "mode": "Local excerpts",
+    "evidence": [],
+    "expected": "Abstain",
+    "pages": [],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.11,
+    "answer": ""
+  },
+  {
+    "question": "What is tomorrow's examination timetable?",
+    "mode": "Local excerpts",
+    "evidence": [],
+    "expected": "Abstain",
+    "pages": [],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.07,
+    "answer": ""
+  },
+  {
+    "question": "Who is the current university vice-chancellor?",
+    "mode": "Local excerpts",
+    "evidence": [],
+    "expected": "Abstain",
+    "pages": [],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.07,
+    "answer": ""
+  },
+  {
+    "question": "What is the hostel fee?",
+    "mode": "Local excerpts",
+    "evidence": [],
+    "expected": "Abstain",
+    "pages": [],
+    "retrieval": true,
+    "citations": true,
+    "coverage": true,
+    "ms": 0.05,
+    "answer": ""
+  }
+]
